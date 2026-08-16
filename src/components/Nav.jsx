@@ -1,10 +1,11 @@
 import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
-import { profile } from "../data/content";
 
 const links = [
-  { href: "#skills", label: "Skills" },
+  { href: "#experience", label: "Experience" },
   { href: "#projects", label: "Projects" },
+  { href: "#skills", label: "Skills" },
+  { href: "#approach", label: "Approach" },
 ];
 
 export default function Nav() {
@@ -39,14 +40,6 @@ export default function Nav() {
               {l.label}
             </a>
           ))}
-          <a
-            href={profile.resumeUrl}
-            target="_blank"
-            rel="noreferrer"
-            className="rounded-full border border-white/10 px-4 py-1.5 text-sm text-paper transition-colors hover:border-accent hover:text-accent"
-          >
-            Resume
-          </a>
         </div>
       </nav>
     </motion.header>

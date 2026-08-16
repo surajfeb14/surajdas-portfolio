@@ -1,5 +1,14 @@
 @import "tailwindcss";
 
+/* Self-hosted fonts — no third-party request, so nothing about a visitor is
+   sent to Google, and text renders without waiting on an external stylesheet. */
+@import "@fontsource/inter/latin-400.css";
+@import "@fontsource/inter/latin-500.css";
+@import "@fontsource/inter/latin-600.css";
+@import "@fontsource/space-grotesk/latin-500.css";
+@import "@fontsource/space-grotesk/latin-600.css";
+@import "@fontsource/space-grotesk/latin-700.css";
+
 @theme {
   --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
   --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
@@ -26,6 +35,15 @@ body {
   color: white;
 }
 
+/* The browser default focus ring computes to near-black against this palette,
+   which is unusable — and the custom cursor hides the pointer, so keyboard
+   users need an unmistakable indicator. */
+:focus-visible {
+  outline: 2px solid var(--color-accent-soft);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
 ::-webkit-scrollbar {
   width: 10px;
 }
@@ -44,6 +62,49 @@ body {
   font-family: var(--font-display);
 }
 
+/* When the custom cursor mounts successfully it hides the native one. The class
+   is added from JS, so if the component ever fails the real cursor stays put. */
+.has-custom-cursor,
+.has-custom-cursor * {
+  cursor: none !important;
+}
+
+/* Hero portrait: locked to monochrome so it belongs to the palette rather than
+   competing with it. Hovering the hero lifts it very slightly — present enough
+   to feel alive, restrained enough to stay a background texture. */
+.portrait-img {
+  filter: grayscale(1) contrast(1.06) brightness(0.58);
+  transition: filter 1100ms cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: filter;
+}
+.portrait-reveal:hover .portrait-img {
+  filter: grayscale(1) contrast(1.09) brightness(0.72);
+}
+
+/* Contact headshot: a transparent cutout that fades into the page at the
+   bottom instead of ending on a hard edge. Monochrome at rest to match the
+   palette, warming to full colour when someone engages with the contact block.
+   The mask lives on the wrapper and the filter on the image — combining both on
+   one element makes Chromium drop the paint entirely at some viewport sizes. */
+.contact-photo-mask {
+  -webkit-mask-image: linear-gradient(to bottom, #000 58%, transparent 97%);
+  mask-image: linear-gradient(to bottom, #000 58%, transparent 97%);
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+
+.contact-photo {
+  display: block;
+  width: 100%;
+  filter: grayscale(1) contrast(1.04) brightness(0.94);
+  transition: filter 700ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+.contact-block:hover .contact-photo {
+  filter: grayscale(0) contrast(1.02) brightness(1);
+}
+
 /* subtle grain texture over the whole page for depth without noise being distracting */
 .grain::before {
   content: "";
@@ -58,6 +119,16 @@ body {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+  .has-custom-cursor,
+  .has-custom-cursor * {
+    cursor: auto !important;
+  }
+  .portrait-img,
+  .portrait-reveal:hover .portrait-img,
+  .contact-photo,
+  .contact-block:hover .contact-photo {
+    transition: none;
   }
   *,
   *::before,
