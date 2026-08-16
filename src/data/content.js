@@ -19,7 +19,12 @@ export const profile = {
 export const stats = [
   { value: 160, suffix: "", label: "Client labs served by the Atlas ABN upgrade I delivered" },
   { value: 200, suffix: "+", label: "Regulated ABN formats built and validated" },
-  { text: "Weeks → hours", label: "Deployment time after automating the release process" },
+  {
+    prefix: "~",
+    value: 90,
+    suffix: "%",
+    label: "Less deployment time after automating the release",
+  },
   { value: 3, suffix: "+ yrs", label: "Building healthcare laboratory software" },
 ];
 

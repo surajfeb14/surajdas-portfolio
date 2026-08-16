@@ -69,7 +69,7 @@ export default function Hero() {
       ref={sectionRef}
       id="top"
       onMouseMove={handlePointerMove}
-      className="portrait-reveal relative flex min-h-screen flex-col justify-center overflow-hidden px-6"
+      className="portrait-reveal relative flex min-h-screen flex-col justify-center overflow-hidden px-6 pb-28 pt-32 sm:pt-28"
     >
       <motion.div
         style={{ y: reduceMotion ? 0 : scrollY, opacity: scrollFade }}
