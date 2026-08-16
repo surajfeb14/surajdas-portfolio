@@ -22,8 +22,7 @@ export default function Experience() {
           transition={{ duration: 0.6 }}
           className="mb-14"
         >
-          <p className="font-mono text-sm tracking-wide text-accent-soft">02 — Experience</p>
-          <h2 className="mt-3 font-display text-3xl font-semibold text-paper sm:text-4xl">
+          <h2 className="font-display text-3xl font-semibold text-paper sm:text-4xl">
             Where I&apos;ve worked
           </h2>
         </motion.div>

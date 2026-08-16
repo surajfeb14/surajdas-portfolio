@@ -102,13 +102,6 @@ export default function Hero() {
         animate="show"
         className="relative z-10 mx-auto w-full max-w-4xl"
       >
-        <motion.p
-          variants={item}
-          className="mb-6 font-mono text-sm tracking-wide text-accent-soft"
-        >
-          01 — Introduction
-        </motion.p>
-
         <motion.h1
           variants={item}
           className="font-display text-5xl font-semibold leading-[1.05] tracking-tight text-paper sm:text-7xl"

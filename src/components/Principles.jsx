@@ -22,8 +22,7 @@ export default function Principles() {
           transition={{ duration: 0.6 }}
           className="mb-14"
         >
-          <p className="font-mono text-sm tracking-wide text-accent-soft">05 — How I Work</p>
-          <h2 className="mt-3 font-display text-3xl font-semibold text-paper sm:text-4xl">
+          <h2 className="font-display text-3xl font-semibold text-paper sm:text-4xl">
             Beyond the code
           </h2>
           <p className="mt-4 max-w-lg text-pretty text-[0.95rem] leading-[1.75] text-paper/65">

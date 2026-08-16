@@ -32,8 +32,7 @@ export default function Footer() {
         </div>
 
         <div className="sm:pb-3">
-          <p className="font-mono text-sm tracking-wide text-accent-soft">06 — Get in touch</p>
-          <h2 className="mt-3 text-balance font-display text-2xl font-semibold leading-snug tracking-tight text-paper sm:text-3xl">
+          <h2 className="text-balance font-display text-2xl font-semibold leading-snug tracking-tight text-paper sm:text-3xl">
             Let&apos;s build something reliable.
           </h2>
           <p className="mx-auto mt-4 max-w-md text-pretty text-[0.95rem] leading-[1.75] text-paper/65 sm:mx-0">

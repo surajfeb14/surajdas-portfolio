@@ -22,8 +22,7 @@ export default function Skills() {
           transition={{ duration: 0.6 }}
           className="mb-14"
         >
-          <p className="font-mono text-sm tracking-wide text-accent-soft">04 — Core Competencies</p>
-          <h2 className="mt-3 font-display text-3xl font-semibold text-paper sm:text-4xl">
+          <h2 className="font-display text-3xl font-semibold text-paper sm:text-4xl">
             Skills &amp; Tools
           </h2>
         </motion.div>
