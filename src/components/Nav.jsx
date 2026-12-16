@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 
 const links = [
   { href: "#experience", label: "Experience" },
+  { href: "#agents", label: "Agents" },
   { href: "#projects", label: "Projects" },
   { href: "#skills", label: "Skills" },
   { href: "#approach", label: "Approach" },

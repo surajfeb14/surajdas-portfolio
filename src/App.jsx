@@ -7,6 +7,7 @@ import Hero from "./components/Hero";
 import StatsStrip from "./components/StatsStrip";
 import Skills from "./components/Skills";
 import Experience from "./components/Experience";
+import Agents from "./components/Agents";
 import Projects from "./components/Projects";
 import Principles from "./components/Principles";
 import Footer from "./components/Footer";
@@ -23,6 +24,7 @@ function App() {
         <Hero />
         <StatsStrip />
         <Experience />
+        <Agents />
         <Projects />
         <Skills />
         <Principles />

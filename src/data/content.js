@@ -20,10 +20,9 @@ export const stats = [
   { value: 160, suffix: "", label: "Client labs served by the Atlas ABN upgrade I delivered" },
   { value: 200, suffix: "+", label: "Regulated ABN formats built and validated" },
   {
-    prefix: "~",
-    value: 90,
+    value: 50,
     suffix: "%",
-    label: "Less deployment time after automating the release",
+    label: "Effort saved on first-draft report work, using RAG",
   },
   { value: 3, suffix: "+ yrs", label: "Building healthcare laboratory software" },
 ];
@@ -51,20 +50,47 @@ export const skillGroups = [
   },
   {
     label: "Frameworks & Web",
-    items: ["React", "Node.js", "REST APIs", "Tailwind CSS", "Bootstrap", "WordPress"],
+    items: ["React", "Node.js", "REST APIs", "Material UI", "Tailwind CSS", "Bootstrap"],
   },
   {
-    label: "Platforms & Tools",
-    items: ["Red Hat Linux", "Azure (AZ-900)", "Docker", "Git", "IIS", "VS Code"],
-  },
-  {
-    label: "AI & Modern Tooling",
+    label: "Cloud & Platforms",
     items: [
+      "Azure (AZ-900)",
+      "Azure Container Apps",
+      "Azure DevOps CI/CD",
+      "Cosmos DB",
+      "Red Hat Linux",
+      "Docker",
+      "Git",
+    ],
+  },
+  {
+    label: "AI & Agents",
+    items: [
+      "RAG",
+      "Azure AI Search",
+      "Knowledge base design",
       "Claude Code",
       "GitHub Copilot",
-      "AI-assisted automation",
       "LLM code review & validation",
+      "AI-assisted automation",
     ],
+  },
+];
+
+export const agents = [
+  {
+    title: "Report Repository AI Agent",
+    year: "2026",
+    status: "In production",
+    tags: ["RAG", "Azure AI Search", "Node.js", "Python", "React", "Cosmos DB"],
+    stat: { value: "Up to 50%", label: "less time to a first draft" },
+    problem:
+      "Every new report design or modification request started from zero — even when something very close to it had already been built, validated and delivered. That knowledge stayed locked inside closed cases where nobody could reach it.",
+    approach:
+      "Coordinated a three-person team to build a retrieval-augmented agent over the team's own delivered work: Node.js and Python REST APIs, Azure AI Search for retrieval, Cosmos DB for storage and a React front end, with local pattern-matching rules validating results before an engineer sees them.",
+    result:
+      "Cuts up to 50% of the time to a first draft. Every case closed and delivered feeds back into the knowledge base, so the saving compounds as the team keeps using it. Running in production, shipped through Azure DevOps CI/CD onto Azure Container Apps.",
   },
 ];
 
@@ -114,6 +140,7 @@ export const experience = [
     period: "2026 — Present",
     bullets: [
       "Planned, coordinated and deployed the business-critical Atlas ABN upgrade in strict compliance with CMS guidelines — delivering to 160 client laboratories across 200+ regulated formats on an accelerated timeline with minimal rework",
+      "Coordinated a three-person team to design and ship the Report Repository AI Agent — a RAG system on Azure AI Search and Cosmos DB that reuses the team's delivered work, cutting up to 50% of the time to a first draft and improving with every case closed",
       "Integrated AI tooling into daily delivery workflows and built custom automation scripts for large-scale projects, compressing a deployment process that previously took weeks down to hours",
       "Leading development of Services Hub, a unified internal platform consolidating the team's tools, automation scripts, dashboards and known-issue repositories, including the business case to senior management",
       "Introduced a formal requirements intake process for CLS reporting to eliminate scope creep and reduce post-delivery rework",
