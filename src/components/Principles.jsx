@@ -37,17 +37,14 @@ export default function Principles() {
           viewport={{ once: true, margin: "-80px" }}
           className="grid grid-cols-1 gap-6 sm:grid-cols-2"
         >
-          {principles.map((p, i) => (
+          {principles.map((p) => (
             <motion.div
               key={p.title}
               variants={card}
               whileHover={{ y: -4, borderColor: "rgba(45,212,191,0.5)" }}
               className="rounded-2xl border border-white/8 bg-white/[0.02] p-7 transition-colors sm:p-8"
             >
-              <span className="font-mono text-xs text-accent-soft">
-                {String(i + 1).padStart(2, "0")}
-              </span>
-              <h3 className="mt-3 text-balance font-display text-xl font-semibold leading-snug tracking-tight text-paper">
+              <h3 className="text-balance font-display text-xl font-semibold leading-snug tracking-tight text-paper">
                 {p.title}
               </h3>
               <p className="mt-3.5 text-pretty text-[0.95rem] leading-[1.75] text-paper/65">
