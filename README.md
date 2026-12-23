@@ -83,10 +83,10 @@ open it to sanity-check the deploy before moving on.
 ### 4. Attach your custom domain
 
 1. In the Pages project → **Custom domains** tab → **Set up a custom domain**.
-2. Enter `sdas.dev`. Because the zone is already on Cloudflare, it's auto-detected and activates
+2. Enter `surajdas.in` (the main address). Because the zone is already on Cloudflare, it's auto-detected and activates
    with one click — no manual DNS record to create or proxy-status toggle to worry about.
-3. Repeat for `surajdas.in` if you want both live, or set it up as a redirect to `sdas.dev` instead
-   of hosting it twice (ask me and I can add a Cloudflare redirect rule for that).
+3. Redirect `sdas.dev` to `surajdas.in` with a Cloudflare redirect rule rather than hosting it
+   twice, so search engines only index one address.
 4. SSL is issued automatically, usually within a couple of minutes.
 
 ### 5. Future updates

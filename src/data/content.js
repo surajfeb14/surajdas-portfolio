@@ -8,7 +8,7 @@ export const profile = {
   phone: "+91 6291152021",
   github: "https://github.com/surajfeb14",
   linkedin: "https://www.linkedin.com/in/sdasdev",
-  site: "https://sdas.dev",
+  site: "https://surajdas.in",
   resumeUrl: "/resume.pdf",
   tagline: "I automate the slow, manual work behind healthcare software delivery.",
   subTagline:
